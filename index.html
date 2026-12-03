@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXÉ BAGS | Maison de Maroquinerie</title>
+  <!-- Google Fonts: Cormorant Garamond & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement-bar">
+    Complimentary Express Delivery &amp; Signature Gift Packaging on Orders Over $500
+  </div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <!-- Mobile Hamburger Menu -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <!-- Brand Logo -->
+      <a href="#home" class="brand-logo">
+        LUXÉ <span>BAGS</span>
+      </a>
+
+      <!-- Primary Links -->
+      <nav class="nav-links" id="navLinks">
+        <button class="close-mobile-menu" id="closeMobileMenu" aria-label="Close Navigation">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#categories" class="nav-link">Collections</a>
+        <a href="#new-arrivals" class="nav-link">New Arrivals</a>
+        <a href="#best-sellers" class="nav-link">Best Sellers</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#footer" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Utility Icons -->
+      <div class="nav-actions">
+        <button class="icon-btn" id="searchToggleBtn" aria-label="Search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+        <button class="icon-btn" id="accountBtn" aria-label="Client Account">
+          <i class="fa-regular fa-user"></i>
+        </button>
+        <button class="icon-btn" id="wishlistToggleBtn" aria-label="Wishlist">
+          <i class="fa-regular fa-heart"></i>
+          <span class="badge" id="wishlistCount">0</span>
+        </button>
+        <button class="icon-btn" id="cartToggleBtn" aria-label="Shopping Bag">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Live Search Overlay -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-overlay-inner container">
+      <div class="search-header">
+        <span class="eyebrow">Atelier Search</span>
+        <button class="close-btn" id="closeSearchBtn" aria-label="Close Search">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="search-input-wrap">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="searchInput" placeholder="Search handbags, clutches, totes, or leather styles..." autocomplete="off" />
+      </div>
+      <div class="search-results-grid" id="searchResults"></div>
+    </div>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-backdrop"></div>
+    <div class="container hero-content">
+      <div class="hero-editorial fade-in-up">
+        <span class="hero-eyebrow">Maison de Maroquinerie &bull; Paris &mdash; Milan</span>
+        <h1 class="hero-title">Elegance is in Every Detail.</h1>
+        <p class="hero-subtitle">Discover the perfect handbag that defines your style.</p>
+        <div class="hero-cta-group">
+          <a href="#new-arrivals" class="btn btn-gold">Shop Now</a>
+          <a href="#special-collection" class="btn btn-outline-light">Explore Collection</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="section categories-section" id="categories">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="eyebrow">Curated Silhouettes</span>
+        <h2 class="section-title">Shop by Category</h2>
+        <p class="section-desc">Explore architectural forms crafted in supple full-grain calfskin, lambskin, and exotic embossed finishes.</p>
+      </div>
+
+      <div class="categories-grid">
+        <div class="category-card" data-category="Shoulder Bags">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=80" alt="Shoulder Bags" />
+          <div class="category-overlay">
+            <span class="category-count">Signature Edit</span>
+            <h3>Shoulder Bags</h3>
+            <span class="category-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Tote Bags">
+          <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=800&q=80" alt="Tote Bags" />
+          <div class="category-overlay">
+            <span class="category-count">Everyday Luxury</span>
+            <h3>Tote Bags</h3>
+            <span class="category-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Crossbody Bags">
+          <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="Crossbody Bags" />
+          <div class="category-overlay">
+            <span class="category-count">Effortless Poise</span>
+            <h3>Crossbody Bags</h3>
+            <span class="category-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Mini Bags">
+          <img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=800&q=80" alt="Mini Bags" />
+          <div class="category-overlay">
+            <span class="category-count">Petite Icons</span>
+            <h3>Mini Bags</h3>
+            <span class="category-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Evening Bags">
+          <img src="https://images.unsplash.com/photo-1564422167509-4f8763ff046e?auto=format&fit=crop&w=800&q=80" alt="Evening Bags" />
+          <div class="category-overlay">
+            <span class="category-count">Soirée Capsule</span>
+            <h3>Evening Bags</h3>
+            <span class="category-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+
+        <div class="category-card" data-category="Luxury Handbags">
+          <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=800&q=80" alt="Luxury Handbags" />
+          <div class="category-overlay">
+            <span class="category-count">Haute Maroquinerie</span>
+            <h3>Luxury Handbags</h3>
+            <span class="category-link">Explore <i class="fa-solid fa-arrow-right"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- New Arrivals & Filterable Catalog -->
+  <section class="section catalog-section" id="new-arrivals">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="eyebrow">Autumn / Winter Atelier</span>
+        <h2 class="section-title">New Arrivals</h2>
+        <p class="section-desc">Refined proportions, brushed champagne-gold hardware, and timeless femininity.</p>
+      </div>
+
+      <!-- Filter & Sort Bar -->
+      <div class="filter-sort-bar">
+        <div class="filter-pills" id="categoryFilters">
+          <button class="filter-pill active" data-filter="All">All</button>
+          <button class="filter-pill" data-filter="Shoulder Bags">Shoulder Bags</button>
+          <button class="filter-pill" data-filter="Tote Bags">Tote Bags</button>
+          <button class="filter-pill" data-filter="Crossbody Bags">Crossbody Bags</button>
+          <button class="filter-pill" data-filter="Mini Bags">Mini Bags</button>
+          <button class="filter-pill" data-filter="Evening Bags">Evening Bags</button>
+          <button class="filter-pill" data-filter="Luxury Handbags">Luxury Handbags</button>
+        </div>
+
+        <div class="sort-control">
+          <label for="sortSelect">Sort by:</label>
+          <select id="sortSelect">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Highest Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Dynamic Product Grid -->
+      <div class="products-grid" id="newArrivalsGrid"></div>
+    </div>
+  </section>
+
+  <!-- About Us Heritage Section -->
+  <section class="section about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-image-frame">
+        <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1000&q=80" alt="LUXÉ BAGS Atelier Craftsmanship" />
+        <div class="about-accent-card">
+          <span class="accent-number">100%</span>
+          <span class="accent-label">Artisanal Italian Leather</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <span class="eyebrow">Our Maison Heritage</span>
+        <h2 class="section-title">Crafted for the Modern Connoisseur</h2>
+        <p class="about-lead">
+          "At LUXÉ BAGS, we believe every woman deserves to feel confident, elegant, and unique. Our collections combine timeless design, modern trends, and exceptional style."
+        </p>
+        <p class="about-body">
+          Each silhouette is hand-finished by master leather artisans using ethically sourced, supple calfskin and custom-milled 18k champagne-gold clasps. Designed to transition effortlessly from daylight poise to evening allure.
+        </p>
+        <div class="about-pillars">
+          <div class="pillar">
+            <i class="fa-regular fa-gem"></i>
+            <div>
+              <h4>Bespoke Hardware</h4>
+              <p>Tarnish-resistant brushed gold closures</p>
+            </div>
+          </div>
+          <div class="pillar">
+            <i class="fa-solid fa-award"></i>
+            <div>
+              <h4>Lifetime Care</h4>
+              <p>Complimentary spa conditioning &amp; repair</p>
+            </div>
+          </div>
+        </div>
+        <a href="#special-collection" class="btn btn-dark">Discover Our Savoir-Faire</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Best Sellers Section -->
+  <section class="section best-sellers-section" id="best-sellers">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="eyebrow">Client Favorites</span>
+        <h2 class="section-title">Iconic Best Sellers</h2>
+        <p class="section-desc">Our most coveted creations celebrated across Paris, Milan, New York, and Tokyo.</p>
+      </div>
+      <div class="products-grid" id="bestSellersGrid"></div>
+    </div>
+  </section>
+
+  <!-- Special Collection Editorial Banner -->
+  <section class="special-collection" id="special-collection">
+    <div class="container special-grid">
+      <div class="special-editorial-text">
+        <span class="eyebrow light">Limited Capsule Edition</span>
+        <h2>La Collection Privée</h2>
+        <p>
+          An intimate tribute to Parisian haute couture. Featuring quilted lambskin, structured architectural top-handles, and delicate rose-champagne silk linings created in strictly numbered editions.
+        </p>
+        <a href="#new-arrivals" class="btn btn-gold" id="discoverCapsuleBtn">Discover Collection</a>
+      </div>
+      <div class="special-editorial-visuals">
+        <div class="editorial-img-main">
+          <img src="https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80" alt="La Collection Privée Handbag" />
+        </div>
+        <div class="editorial-img-secondary">
+          <img src="https://images.unsplash.com/photo-1575032617751-6ddec2089882?auto=format&fit=crop&w=700&q=80" alt="Luxury Clutch Detail" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews Section -->
+  <section class="section reviews-section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="eyebrow">Client Voices</span>
+        <h2 class="section-title">Words of Elegance</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">
+            "The Étoile Quilted Flap rivals heritage Parisian houses in every stitch. The calfskin feels buttery soft, and the champagne-gold chain catches the light effortlessly."
+          </p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80" alt="Camille Laurent" />
+            <div>
+              <h4>Camille Laurent</h4>
+              <span>Paris, France &bull; Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">
+            "I carry the Saint-Honoré Structured Tote daily for client meetings. It holds my laptop gracefully without losing its sculptural silhouette. Truly timeless."
+          </p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=80" alt="Elena Rostova" />
+            <div>
+              <h4>Elena Rostova</h4>
+              <span>Milan, Italy &bull; Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="review-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">
+            "From the ivory keepsake box to the blush dust bag, unboxing my Lumière Pearl Evening Clutch felt like a private salon appointment. Pure perfection."
+          </p>
+          <div class="reviewer">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=200&q=80" alt="Sophia Sterling" />
+            <div>
+              <h4>Sophia Sterling</h4>
+              <span>New York, USA &bull; Verified Buyer</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter-section">
+    <div class="container newsletter-box">
+      <span class="eyebrow">Private Salon Access</span>
+      <h2>Join our world of elegance and discover exclusive offers.</h2>
+      <p>Receive private invitations to seasonal previews, limited-edition drops, and 10% off your first acquisition.</p>
+      <form class="newsletter-form" id="newsletterForm" novalidate>
+        <input type="email" id="newsletterEmail" placeholder="Enter your email address" required />
+        <button type="submit" class="btn btn-gold">Subscribe</button>
+      </form>
+      <p class="newsletter-feedback" id="newsletterFeedback"></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo light">LUXÉ <span>BAGS</span></a>
+        <p>
+          Modern Parisian-inspired leather goods crafted for women who celebrate grace, confidence, and enduring beauty.
+        </p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest-p"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#categories">Collections</a></li>
+          <li><a href="#new-arrivals">New Arrivals</a></li>
+          <li><a href="#best-sellers">Best Sellers</a></li>
+          <li><a href="#about">Our Heritage</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">Complimentary Shipping</a></li>
+          <li><a href="#">Returns &amp; Exchanges</a></li>
+          <li><a href="#">Leather Care &amp; Spa</a></li>
+          <li><a href="#">Authenticity Guarantee</a></li>
+          <li><a href="#">Book a Private Styling</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Maison Concierge</h4>
+        <p class="footer-contact"><i class="fa-regular fa-envelope"></i> concierge@luxebags.com</p>
+        <p class="footer-contact"><i class="fa-solid fa-phone"></i> +33 1 42 68 55 00</p>
+        <p class="footer-contact"><i class="fa-solid fa-location-dot"></i> 24 Rue Cambon, 75001 Paris</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 LUXÉ BAGS. All Rights Reserved.</p>
+      <div class="payment-methods">
+        <i class="fa-brands fa-cc-visa" title="Visa"></i>
+        <i class="fa-brands fa-cc-mastercard" title="Mastercard"></i>
+        <i class="fa-brands fa-cc-amex" title="American Express"></i>
+        <i class="fa-brands fa-cc-apple-pay" title="Apple Pay"></i>
+        <i class="fa-brands fa-cc-paypal" title="PayPal"></i>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="drawer-header">
+      <h3>Shopping Bag (<span id="drawerCartCount">0</span>)</h3>
+      <button class="close-btn" id="closeCartBtn" aria-label="Close Cart">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="shipping-bar">
+      <p id="shippingProgressText">Add $500 more for complimentary express delivery</p>
+      <div class="progress-track">
+        <div class="progress-fill" id="shippingProgressFill"></div>
+      </div>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer">
+      <div class="subtotal-row">
+        <span>Subtotal</span>
+        <strong id="cartSubtotal">$0.00</strong>
+      </div>
+      <p class="tax-note">Complimentary signature gift wrapping included.</p>
+      <button class="btn btn-gold btn-block" id="checkoutBtn">Proceed to Checkout</button>
+    </div>
+  </aside>
+
+  <!-- Slide-out Wishlist Drawer -->
+  <aside class="drawer" id="wishlistDrawer" aria-label="Saved Wishlist">
+    <div class="drawer-header">
+      <h3>Saved Wishlist (<span id="drawerWishlistCount">0</span>)</h3>
+      <button class="close-btn" id="closeWishlistBtn" aria-label="Close Wishlist">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="drawer-body" id="wishlistItemsContainer"></div>
+  </aside>
+
+  <!-- Quick View Product Modal -->
+  <div class="modal-backdrop" id="quickViewModal">
+    <div class="modal-dialog quick-view-dialog">
+      <button class="modal-close" id="closeQuickViewBtn" aria-label="Close Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="quick-view-grid" id="quickViewContent"></div>
+    </div>
+  </div>
+
+  <!-- Client Account Login / Register Modal -->
+  <div class="modal-backdrop" id="accountModal">
+    <div class="modal-dialog account-dialog">
+      <button class="modal-close" id="closeAccountBtn" aria-label="Close Account Modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="accountModalBody">
+        <div class="account-tabs">
+          <button class="account-tab active" data-tab="login">Sign In</button>
+          <button class="account-tab" data-tab="register">Create Account</button>
+        </div>
+
+        <!-- Login Form -->
+        <form class="auth-form" id="loginForm">
+          <span class="eyebrow">Welcome Back</span>
+          <h3>Access Your LUXÉ Salon</h3>
+          <div class="form-group">
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" placeholder="client@luxebags.com" required />
+          </div>
+          <div class="form-group">
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" placeholder="••••••••" required />
+          </div>
+          <button type="submit" class="btn btn-gold btn-block">Sign In</button>
+        </form>
+
+        <!-- Register Form -->
+        <form class="auth-form hidden" id="registerForm">
+          <span class="eyebrow">Join the Maison</span>
+          <h3>Create Client Profile</h3>
+          <div class="form-group">
+            <label for="regName">Full Name</label>
+            <input type="text" id="regName" placeholder="Camille Laurent" required />
+          </div>
+          <div class="form-group">
+            <label for="regEmail">Email Address</label>
+            <input type="email" id="regEmail" placeholder="camille@luxebags.com" required />
+          </div>
+          <div class="form-group">
+            <label for="regPassword">Password</label>
+            <input type="password" id="regPassword" placeholder="Minimum 6 characters" required />
+          </div>
+          <button type="submit" class="btn btn-gold btn-block">Create Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastNotification"></div>
+
+  <!-- Custom JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
